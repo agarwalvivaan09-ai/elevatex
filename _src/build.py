@@ -194,7 +194,7 @@ ADVISORS = [
     ('yaahvi', 'Yaahvi Kamalia', 'Former Director of Events', 'images/team/elevatex-yaahvi-kamalia.jpg', ['https://www.instagram.com/yaahvikamalia']),
 ]
 LEADERSHIP = [
-    ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', 'images/team/elevatex-kashvi-saraogi.jpg', []),
+    ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', 'images/team/elevatex-kashvi-saraogi.jpg', ['https://www.instagram.com/saraogi_kashvi']),
     ('shreya', 'Shreya Parekh', 'Chief Financial Officer', 'images/team/elevatex-shreya-parekh.jpg', ['https://www.instagram.com/shreya__parekh']),
     ('akshat', 'Akshat Pansari', 'Chief Operating Officer', 'images/team/elevatex-akshat-pansari.jpg', ['https://www.instagram.com/pansariakshat']),
     ('aryaman', 'Aryaman Bagaria', 'Chief Human Resources Officer', None, []),
