@@ -186,7 +186,7 @@ FOUNDERS = [
 ]
 ADVISORS = [
     ('krishank', 'Krishank Jain', 'Former CFO', 'images/team/elevatex-krishank-jain.jpg', ['https://www.instagram.com/krishankjain_']),
-    ('kaschith', 'Kaschith Saraogi', 'Former Head of Drives', 'images/team/elevatex-kaschith-saraogi.jpg', ['https://www.instagram.com/kaschith_saraogi']),
+    ('kaschith', 'Kaschith Saraogi', 'Former Director of Drives', 'images/team/elevatex-kaschith-saraogi.jpg', ['https://www.instagram.com/kaschith_saraogi']),
     ('abhaay', 'Abhaay Jhawar', 'Former CMO & Head of Operations', 'images/team/elevatex-abhaay-jhawar.jpeg',
      ['https://www.instagram.com/abhaay09', 'https://www.linkedin.com/in/abhaay-jhawar-054734370']),
     ('pragya', 'Pragya Chharia', 'Former CMO', 'images/team/elevatex-pragya-chharia.jpg', ['https://www.instagram.com/pragyachharia._']),
