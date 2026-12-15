@@ -197,10 +197,10 @@ LEADERSHIP = [
     ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', 'images/team/elevatex-kashvi-saraogi.jpg', ['https://www.instagram.com/saraogi_kashvi']),
     ('shreya', 'Shreya Parekh', 'Chief Financial Officer', 'images/team/elevatex-shreya-parekh.jpg', ['https://www.instagram.com/shreya__parekh']),
     ('akshat', 'Akshat Pansari', 'Chief Operating Officer', 'images/team/elevatex-akshat-pansari.jpg', ['https://www.instagram.com/pansariakshat']),
-    ('aryaman', 'Aryaman Bagaria', 'Chief Human Resources Officer', None, []),
+    ('aryamn', 'Aryamn Bagaria', 'Chief Human Resources Officer', 'images/team/elevatex-aryamn-bagaria.jpg', ['https://www.instagram.com/aryamnbagaria']),
     ('leora', 'Leora Tapadia', 'Chief Marketing Officer', None, []),
     ('samarth', 'Samarth Agarwal', 'Director of Drives', 'images/team/elevatex-samarth-agarwal.jpg', ['https://www.instagram.com/samarth_agxrwal']),
-    ('farishta', 'Farishta Halim', 'Director of Events', None, ['https://www.instagram.com/farishtahalim']),
+    ('farishta', 'Farishta Halim', 'Director of Events', 'images/team/elevatex-farishta-halim.jpg', ['https://www.instagram.com/farishtahalim']),
 ]
 ORG = {'@id': f'{SITE}/#org'}
 
