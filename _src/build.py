@@ -189,9 +189,18 @@ ADVISORS = [
     ('kaschith', 'Kaschith Saraogi', 'Former Head of Drives', 'images/team/elevatex-kaschith-saraogi.jpg', ['https://www.instagram.com/kaschith_saraogi']),
     ('abhaay', 'Abhaay Jhawar', 'Former CMO & Head of Operations', 'images/team/elevatex-abhaay-jhawar.jpeg',
      ['https://www.instagram.com/abhaay09', 'https://www.linkedin.com/in/abhaay-jhawar-054734370']),
-    ('pragya', 'Pragya Chharia', 'Chief Marketing Officer', 'images/team/elevatex-pragya-chharia.jpg', ['https://www.instagram.com/pragyachharia._']),
-    ('nityam', 'Nityam Chaurasia', 'Director of Events', None, []),
-    ('yaahvi', 'Yaahvi Kamalia', 'Director of Events', 'images/team/elevatex-yaahvi-kamalia.jpg', ['https://www.instagram.com/yaahvikamalia']),
+    ('pragya', 'Pragya Chharia', 'Former CMO', 'images/team/elevatex-pragya-chharia.jpg', ['https://www.instagram.com/pragyachharia._']),
+    ('nityam', 'Nityam Chaurasia', 'Former Head of Events', None, []),
+    ('yaahvi', 'Yaahvi Kamalia', 'Former Head of Events', 'images/team/elevatex-yaahvi-kamalia.jpg', ['https://www.instagram.com/yaahvikamalia']),
+]
+LEADERSHIP = [
+    ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', None, []),
+    ('shreya', 'Shreya Parekh', 'Chief Financial Officer', 'images/team/elevatex-shreya-parekh.jpg', ['https://www.instagram.com/shreya__parekh']),
+    ('akshat', 'Akshat Pansari', 'Chief Operating Officer', None, []),
+    ('aryaman', 'Aryaman Bagaria', 'Chief Human Resources Officer', None, []),
+    ('leoria', 'Leoria Tapadia', 'Chief Marketing Officer', None, []),
+    ('samarth', 'Samarth Agarwal', 'Director of Drives', None, []),
+    ('farishta', 'Farishta Halim', 'Director of Events', None, []),
 ]
 ORG = {'@id': f'{SITE}/#org'}
 
@@ -208,6 +217,7 @@ def person(key, name, role, url, image, links):
 
 FOUNDER_NODES = {f[3]: person(f[0], f[1], f[2], f[3], f[4], f[5]) for f in FOUNDERS}
 ADVISOR_NODES = [person(a[0], a[1], a[2], 'team.html', a[3], a[4]) for a in ADVISORS]
+LEADERSHIP_NODES = [person(a[0], a[1], a[2], 'team.html', a[3], a[4]) for a in LEADERSHIP]
 
 
 def ld(data):
@@ -215,11 +225,11 @@ def ld(data):
 
 
 def people_schema(name):
-    """Founders and advisors on the Team page; the founder on each founder's note."""
+    """Founders, leadership and advisors on the Team page; the founder on each founder's note."""
     if name == 'team.html':
         return ld({'@context': 'https://schema.org', '@type': 'NGO', '@id': ORG['@id'], 'name': 'ElevateX',
                    'founder': [{'@id': p['@id']} for p in FOUNDER_NODES.values()],
-                   'member': list(FOUNDER_NODES.values()) + ADVISOR_NODES})
+                   'member': list(FOUNDER_NODES.values()) + LEADERSHIP_NODES + ADVISOR_NODES})
     if name in FOUNDER_NODES:
         return ld({'@context': 'https://schema.org', '@type': 'ProfilePage', 'mainEntity': FOUNDER_NODES[name]})
     return ''
