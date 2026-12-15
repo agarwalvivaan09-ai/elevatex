@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ElevateX Drive Performance Index (EDPI)</title>
-<meta name="description" content="EDPI gives every ElevateX drive one score that shows how well it turned money, people and time into real impact. How it works, the formulas, a worked example and a calculator.">
+<meta name="description" content="EDPI gives every ElevateX drive one score out of 115 that shows how well it turned money and volunteers into the impact it planned. What the score means, how it is calculated, and a calculator.">
 <link rel="canonical" href="https://elevate-x.in/edpi.html">
 <meta property="og:title" content="ElevateX Drive Performance Index (EDPI)">
-<meta property="og:description" content="EDPI gives every ElevateX drive one score that shows how well it turned money, people and time into real impact. How it works, the formulas, a worked example and a calculator.">
+<meta property="og:description" content="EDPI gives every ElevateX drive one score out of 115 that shows how well it turned money and volunteers into the impact it planned. What the score means, how it is calculated, and a calculator.">
 <meta property="og:url" content="https://elevate-x.in/edpi.html">
 <meta property="og:image" content="https://elevate-x.in/images/gallery/elevatex-gallery-clean-up-2.jpg">
 <meta property="og:type" content="website">
@@ -59,28 +59,42 @@
 <section class="page-head">
   <div class="wrap">
     <h1>ElevateX Drive Performance Index</h1>
-    <p class="lede">One score that shows how well a drive turned money, people and time into real impact. We call it EDPI, and every ElevateX drive gets one.</p>
+    <p class="lede">EDPI is how we measure our drives. Every drive is scored against the plan it made before it started, so we can see what worked, what fell short, and whether we are getting better over time.</p>
     <p class="meta">Designed and developed by <a href="founder.html">Vivaan Agarwal</a> for ElevateX.</p>
     <nav class="edpi-toc" aria-label="On this page">
-      <a href="#why">Why we built it</a><a href="#steps">How a drive is scored</a><a href="#try">Try it</a><a href="#inputs">Inputs</a><a href="#settings">Fixed settings</a><a href="#calculation">The calculation</a><a href="#example">Worked example</a><a href="#reading">Reading the score</a><a href="#rules">Data rules</a><a href="#limits">Design choices and limits</a>
+      <a href="#overview">Overview</a><a href="#steps">How it works</a><a href="#try">Calculator</a><a href="#example">Example</a><a href="#reading">Reading a score</a><a href="#methodology">Methodology</a><a href="#limits">Limitations</a>
     </nav>
   </div>
 </section>
 
-<section class="section tight" id="why">
+<section class="section tight" id="overview">
   <div class="wrap">
     <div class="edpi">
       <div>
-        <h2>Why we built EDPI</h2>
-        <p>Every ElevateX drive takes money, time and a lot of effort from our members. Until EDPI, there was no clear way to say whether one drive went better than another. A big drive is not always a better drive, and a cheap drive is not always a good one.</p>
-        <p>EDPI gives every drive one score. A drive that does exactly what it planned scores <b>100</b>. It can go above 100 by getting more volunteers than planned and by working with an outside partner. The highest possible score is <b>115</b>.</p>
+        <h2>One score for every drive</h2>
+        <p>A bigger drive is not always a better one, and a cheaper drive is not always a good one. EDPI looks at three things together: the impact a drive had, how well it used its money, and how well it used its volunteers.</p>
+        <p>A drive that does exactly what it planned scores <b>100</b>. It can go higher by bringing in more volunteers than expected or by working with an outside partner, up to a maximum of <b>115</b>.</p>
       </div>
       <div class="pillars">
-        <div class="pillar"><div class="row"><span>Impact</span><span>50%</span></div><div class="bar"><i style="width:100%;background:var(--amber)"></i></div><p>Did we actually achieve what we set out to do?</p></div>
-        <div class="pillar"><div class="row"><span>Money</span><span>25%</span></div><div class="bar"><i style="width:50%;background:var(--sky)"></i></div><p>Did we spend wisely, and did we stay inside the fund?</p></div>
-        <div class="pillar"><div class="row"><span>Volunteers</span><span>25%</span></div><div class="bar"><i style="width:50%;background:var(--coral)"></i></div><p>Did enough people show up, and was the work shared fairly?</p></div>
-        <div class="pillar"><div class="row"><span>Partner bonus</span><span>+10</span></div><p>For working with at least one outside partner.</p></div>
+        <div class="pillar"><div class="row"><span>Impact</span><span>50%</span></div><div class="bar"><i style="width:100%;background:var(--amber)"></i></div><p>Did the drive achieve what it set out to do?</p></div>
+        <div class="pillar"><div class="row"><span>Money</span><span>25%</span></div><div class="bar"><i style="width:50%;background:var(--sky)"></i></div><p>Was the money well spent, and did the drive stay within budget?</p></div>
+        <div class="pillar"><div class="row"><span>Volunteers</span><span>25%</span></div><div class="bar"><i style="width:50%;background:var(--coral)"></i></div><p>Did enough people take part, and was the work shared fairly?</p></div>
+        <div class="pillar"><div class="row"><span>Partner bonus</span><span>+10</span></div><p>For working with at least one outside organisation.</p></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What each part measures</h2>
+    </div>
+    <div class="cards two">
+      <div class="card"><div class="body"><span class="tag">Impact, 50%</span><p>How much of its target the drive reached, in the unit it actually produces: meals served, kilograms collected, saplings planted. Reaching the target scores full marks. Impact carries half the weight because it is the reason the drive exists.</p></div></div>
+      <div class="card"><div class="body"><span class="tag">Money, 25%</span><p>Two checks. First, the cost per person helped, compared with what our drives usually spend (Rs. 53.42). Second, whether the drive stayed within its budget. A drive needs to do well on both to score well.</p></div></div>
+      <div class="card"><div class="body"><span class="tag">Volunteers, 25%</span><p>Two checks. First, how many volunteers came compared with how many were planned. Second, whether each volunteer was asked for a reasonable amount of time. A big turnout counts for less if a few people did most of the work.</p></div></div>
+      <div class="card"><div class="body"><span class="tag">Partner bonus, +10</span><p>Ten extra points when a drive works with at least one outside organisation, such as an NGO, a school or the police. It is a bonus, so a drive without a partner loses nothing.</p></div></div>
     </div>
   </div>
 </section>
@@ -88,15 +102,13 @@
 <section class="section tight" id="steps">
   <div class="wrap">
     <div class="section-head">
-      <h2>How a drive is scored</h2>
-      <p>Every drive follows the same five steps.</p>
+      <h2>How it works</h2>
+      <p>Every drive goes through the same three stages.</p>
     </div>
     <div class="steps">
-      <div class="step"><h3>Make the plan</h3><p>Before the drive, the organiser fills in six planning values. These are the targets the drive will be judged against.</p></div>
-      <div class="step"><h3>Lock the plan</h3><p>Once the drive starts, nobody changes these values. If targets could be changed afterwards, the score would mean nothing.</p></div>
-      <div class="step"><h3>Run the drive and keep records</h3><p>Receipts for the money spent, a count of the people helped, a sign-in sheet with each volunteer's hours, and a record of the impact achieved.</p></div>
-      <div class="step"><h3>Enter the results</h3><p>After the drive, five values are recorded.</p></div>
-      <div class="step"><h3>Calculate and read the score</h3><p>The result comes from the formulas below and is read against the drive's own plan.</p></div>
+      <div class="step"><h3>Plan, then lock the plan</h3><p>Before the drive, the organiser sets its targets: volunteers, hours, budget and impact. Once the drive starts, the plan can't be changed, so the score can't be adjusted after the fact.</p></div>
+      <div class="step"><h3>Run the drive and keep records</h3><p>The team keeps receipts, a count of the people helped, a sign-in sheet with each volunteer's hours, and a record of what was achieved.</p></div>
+      <div class="step"><h3>Score and review</h3><p>The results are compared with the plan to produce the score. The team then looks at the weakest of the three parts in its debrief.</p></div>
     </div>
   </div>
 </section>
@@ -104,8 +116,8 @@
 <section class="section tight tint" id="try">
   <div class="wrap">
     <div class="section-head">
-      <h2>Try it</h2>
-      <p>Change any number and the score updates. It starts with the worked example from further down this page.</p>
+      <h2>Score a drive</h2>
+      <p>Change any number and the score updates. It starts with the example drive shown further down.</p>
     </div>
     <form class="edpi-calc" id="edpiCalc" novalidate>
       <fieldset>
@@ -138,257 +150,113 @@
   </div>
 </section>
 
-<section class="section tight" id="inputs">
-  <div class="wrap"><div class="prose-wide">
-    <div class="section-head">
-      <h2>Inputs</h2>
-      <p>Every input has a simple name, and the same names are used in every formula.</p>
-    </div>
-    <h3 class="table-title">Entered after the drive</h3>
-    <div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Name</th><th>Meaning</th><th>Unit</th><th>Rule</th></tr></thead>
-      <tbody>
-        <tr><td><code>Spent</code></td><td>Total money spent on the drive</td><td>Rs.</td><td>0 or more</td></tr>
-        <tr><td><code>PeopleHelped</code></td><td>Total number of beneficiaries reached</td><td>people</td><td>whole number, 0 or more</td></tr>
-        <tr><td><code>Volunteers</code></td><td>Number of volunteers who actually took part</td><td>people</td><td>whole number, 0 or more</td></tr>
-        <tr><td><code>HoursEach</code></td><td>Hours given by each volunteer (one entry per volunteer)</td><td>hours</td><td>between <code>MinHours</code> and <code>MaxHours</code></td></tr>
-        <tr><td><code>ImpactDone</code></td><td>Impact actually achieved, in the drive's own unit (meals, kg, trees, books)</td><td>impact units</td><td>0 or more</td></tr>
-      </tbody>
-    </table></div>
-    <h3 class="table-title">Set before the drive (locked once it starts)</h3>
-    <div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Name</th><th>Meaning</th><th>Unit</th><th>Rule</th></tr></thead>
-      <tbody>
-        <tr><td><code>PlannedVolunteers</code></td><td>Number of volunteers we expect</td><td>people</td><td>more than 0</td></tr>
-        <tr><td><code>PlannedHours</code></td><td>Average hours we expect from each volunteer</td><td>hours</td><td>more than 0</td></tr>
-        <tr><td><code>ImpactTarget</code></td><td>Impact we aim for, in the same unit as <code>ImpactDone</code></td><td>impact units</td><td>more than 0</td></tr>
-        <tr><td><code>Budget</code></td><td>Money set aside for this drive</td><td>Rs.</td><td>more than 0</td></tr>
-        <tr><td><code>NormalCost</code></td><td>Usual cost per beneficiary (currently Rs. 53.42)</td><td>Rs. per person</td><td>more than 0</td></tr>
-        <tr><td><code>HasPartner</code></td><td>1 if the drive has at least one outside partner, otherwise 0</td><td>yes or no</td><td>0 or 1</td></tr>
-      </tbody>
-    </table></div>
-  </div>
-</div>
-</section>
-
-<section class="section tight" id="settings">
-  <div class="wrap"><div class="prose-wide">
-    <div class="section-head">
-      <h2>Fixed settings</h2>
-      <p>These numbers are set by ElevateX and are the same for every drive. If we ever change one, we change it here and nowhere else. The three weights always add up to 1.</p>
-    </div>
-    <div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Name</th><th>Meaning</th><th class="num">Value</th></tr></thead>
-      <tbody>
-        <tr><td><code>NormalCost</code></td><td>Usual cost per beneficiary</td><td class="num">Rs. 53.42</td></tr>
-        <tr><td><code>OverspendStart</code></td><td>Using more than this share of the fund starts losing points</td><td class="num">1.00 (100%)</td></tr>
-        <tr><td><code>OverspendZero</code></td><td>Share of the fund at which the budget score hits 0</td><td class="num">1.50 (150%)</td></tr>
-        <tr><td><code>TurnoutMax</code></td><td>Highest turnout score allowed</td><td class="num">150</td></tr>
-        <tr><td><code>WMoney</code></td><td>Weight of the money score</td><td class="num">0.25</td></tr>
-        <tr><td><code>WVolunteer</code></td><td>Weight of the volunteer score</td><td class="num">0.25</td></tr>
-        <tr><td><code>WImpact</code></td><td>Weight of the impact score</td><td class="num">0.50</td></tr>
-        <tr><td><code>PartnerBonusMax</code></td><td>Bonus points for an outside partner</td><td class="num">10</td></tr>
-        <tr><td><code>MinHours</code>, <code>MaxHours</code></td><td>Believable hours for one volunteer, used to catch typing mistakes</td><td class="num">0.5 and 24</td></tr>
-      </tbody>
-    </table></div>
-  </div>
-</div>
-</section>
-
-<section class="section tight tint" id="calculation">
-  <div class="wrap"><div class="prose-wide">
-    <div class="section-head">
-      <h2>The calculation</h2>
-      <p>Four steps. After each formula there's a short note on what it does, why we need it and the thinking behind it.</p>
-    </div>
-
-    <h3 class="calc-step">Step 1: Basic figures</h3>
-    <div class="formula">
-      <p><code>TotalHours</code> = the sum of <code>HoursEach</code> for every volunteer</p>
-      <p><code>AvgHours</code> = <code>TotalHours</code> ÷ <code>Volunteers</code></p>
-      <p><code>CostPerPerson</code> = <code>Spent</code> ÷ <code>PeopleHelped</code></p>
-      <p><code>BudgetUsed</code> = <code>Spent</code> ÷ <code>Budget</code></p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Turns the raw entries into four simple figures: total volunteer hours, average hours per volunteer, money spent per beneficiary, and the share of the fund we used (1.00 means we used all of it).</p>
-      <p><b>Why we need it.</b> We can't fairly compare a small drive with a big one using raw totals. Averages and ratios take the size out of the picture.</p>
-      <p><b>The thinking behind it.</b> Each figure is just an addition or a division. There is no judgement in this step.</p>
-    </div>
-
-    <h3 class="calc-step">Step 2: Four scores</h3>
-    <p>Each score is out of 100, except turnout, which can go higher. A higher score is always better.</p>
-
-    <h4>Cost score</h4>
-    <div class="formula">
-      <p>If <code>CostPerPerson</code> ≤ <code>NormalCost</code>: <code>CostScore</code> = 100</p>
-      <p>Otherwise: <code>CostScore</code> = 100 × <code>NormalCost</code> ÷ <code>CostPerPerson</code> (with the fixed settings, 5342 ÷ <code>CostPerPerson</code>)</p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Compares what the drive spent on each beneficiary with what ElevateX usually spends.</p>
-      <p><b>Why we need it.</b> Money spent only means something when we know how many people it helped. Looking at total spending alone would make small drives look better than they are.</p>
-      <p><b>The thinking behind it.</b> The score is the usual cost divided by the actual cost. If a drive spends twice the usual amount per person, it gets 50. If it spends less than usual, it gets full marks but nothing extra, so one very cheap drive can't hide problems somewhere else.</p>
-    </div>
-
-    <h4>Budget score</h4>
-    <div class="formula">
-      <p>If <code>BudgetUsed</code> ≤ <code>OverspendStart</code>: <code>BudgetScore</code> = 100</p>
-      <p>If <code>BudgetUsed</code> is between the two limits: <code>BudgetScore</code> = 100 − 100 × (<code>BudgetUsed</code> − <code>OverspendStart</code>) ÷ (<code>OverspendZero</code> − <code>OverspendStart</code>)</p>
-      <p>If <code>BudgetUsed</code> ≥ <code>OverspendZero</code>: <code>BudgetScore</code> = 0</p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Checks that the drive stayed inside its fund. With the fixed settings, the middle case loses 2 points for every extra 1% of the fund spent.</p>
-      <p><b>Why we need it.</b> Going over budget takes money away from other drives, so it needs its own penalty.</p>
-      <p><b>The thinking behind it.</b> There is no penalty up to 100% of the fund. After that, the score drops in a straight line and reaches 0 at 150%. We deliberately do not score underspending here. A drive that does less already loses points through cost per person and through impact. If we rewarded spending more, it would cancel out the cost score, because the extra spending and the higher cost per person would balance each other exactly.</p>
-    </div>
-
-    <h4>Turnout score</h4>
-    <div class="formula">
-      <p><code>TurnoutScore</code> = 100 × <code>Volunteers</code> ÷ <code>PlannedVolunteers</code>, up to a limit of <code>TurnoutMax</code> (150)</p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Compares the number of volunteers who came with the number we expected.</p>
-      <p><b>Why we need it.</b> A big turnout shows that the drive reached people and got them involved, so it should be rewarded, even when it goes beyond the plan.</p>
-      <p><b>The thinking behind it.</b> Half the planned turnout gives 50, the planned turnout gives 100, and anything above that earns extra credit up to 150. The limit stops one huge crowd from taking over the whole index.</p>
-    </div>
-
-    <h4>Time score</h4>
-    <div class="formula">
-      <p>If <code>AvgHours</code> ≤ <code>PlannedHours</code>: <code>TimeScore</code> = 100</p>
-      <p>Otherwise: <code>TimeScore</code> = 100 × <code>PlannedHours</code> ÷ <code>AvgHours</code></p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Compares the average hours each volunteer gave with the hours we planned.</p>
-      <p><b>Why we need it.</b> If each volunteer has to give a lot of time, the drive is asking too much of its people. Fewer hours per volunteer means the work was shared well.</p>
-      <p><b>The thinking behind it.</b> The score is the planned hours divided by the actual hours, so doubling the planned hours gives 50. Hours at or below the plan score 100.</p>
-    </div>
-
-    <h3 class="calc-step">Step 3: Three pillars and a bonus</h3>
-
-    <h4>Money score</h4>
-    <div class="formula"><p><code>MoneyScore</code> = √(<code>CostScore</code> × <code>BudgetScore</code>)</p></div>
-    <div class="why">
-      <p><b>What it does.</b> Combines the cost score and the budget score into one score for money.</p>
-      <p><b>Why we need it.</b> A drive can be cheap per person and still overspend, or stay on budget and still waste money. Doing well financially means getting both right.</p>
-      <p><b>The thinking behind it.</b> The square root of the two scores multiplied together is called the geometric mean. It equals the normal average when the two scores are the same, and it falls below the normal average when they are far apart. If either score is 0, the money score is 0.</p>
-    </div>
-
-    <h4>Volunteer score</h4>
-    <div class="formula">
-      <p><code>VolunteerScore</code> = 2 × <code>TurnoutScore</code> × <code>TimeScore</code> ÷ (<code>TurnoutScore</code> + <code>TimeScore</code>)</p>
-      <p>If <code>TurnoutScore</code> + <code>TimeScore</code> is 0, the volunteer score is 0.</p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Combines turnout and time per volunteer into one score for volunteers.</p>
-      <p><b>Why we need it.</b> A big crowd is only good news if the work was shared fairly, and light hours mean little if hardly anyone came.</p>
-      <p><b>The thinking behind it.</b> This is called the harmonic mean. It stays closer to the weaker of the two scores, so a strong result on one can't cover up a weak result on the other. For example, a turnout score of 150 with a time score of 50 gives 75, not the normal average of 100.</p>
-    </div>
-
-    <h4>Impact score</h4>
-    <div class="formula">
-      <p>If <code>ImpactDone</code> &lt; <code>ImpactTarget</code>: <code>ImpactScore</code> = 100 × <code>ImpactDone</code> ÷ <code>ImpactTarget</code></p>
-      <p>Otherwise: <code>ImpactScore</code> = 100</p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Measures what share of the impact target we actually reached.</p>
-      <p><b>Why we need it.</b> Money and volunteers are what we put in. Impact is the reason the drive exists.</p>
-      <p><b>The thinking behind it.</b> Hitting the target gives 100. The target has to be set before the drive, in the unit the drive really produces, like meals served or kilograms collected.</p>
-    </div>
-
-    <h4>Partnership bonus</h4>
-    <div class="formula"><p><code>PartnerBonus</code> = 10 if <code>HasPartner</code> = 1, otherwise 0</p></div>
-    <div class="why">
-      <p><b>What it does.</b> Adds 10 points when the drive worked with at least one outside partner.</p>
-      <p><b>Why we need it.</b> Partnerships help ElevateX reach more people, but not every drive needs one.</p>
-      <p><b>The thinking behind it.</b> It is a bonus on top of the main score, not one of the three pillars, so a drive without a partner doesn't lose anything.</p>
-    </div>
-
-    <h3 class="calc-step">Step 4: The final index</h3>
-    <div class="formula formula-final">
-      <p><code>EDPI</code> = 0.25 × <code>MoneyScore</code> + 0.25 × <code>VolunteerScore</code> + 0.50 × <code>ImpactScore</code> + <code>PartnerBonus</code></p>
-    </div>
-    <div class="why">
-      <p><b>What it does.</b> Adds the three weighted pillars and the bonus to get one final number.</p>
-      <p><b>Why we need it.</b> Members and organisers need a single score so they can compare drives and see whether we are improving.</p>
-      <p><b>The thinking behind it.</b> A weighted sum is easy to check by hand. Impact gets half of the weight because it is the whole point of a drive. Money and volunteers share the other half equally.</p>
-    </div>
-    <div class="table-wrap narrow-table"><table class="data-table">
-      <thead><tr><th>Part</th><th class="num">Highest possible</th></tr></thead>
-      <tbody>
-        <tr><td><code>MoneyScore</code></td><td class="num">100</td></tr>
-        <tr><td><code>VolunteerScore</code></td><td class="num">120 (turnout 150, time 100)</td></tr>
-        <tr><td><code>ImpactScore</code></td><td class="num">100</td></tr>
-        <tr><td>Weighted total</td><td class="num">105</td></tr>
-        <tr><td><code>PartnerBonus</code></td><td class="num">10</td></tr>
-        <tr class="total"><td><code>EDPI</code></td><td class="num">115</td></tr>
-      </tbody>
-    </table></div>
-  </div>
-</div>
-</section>
-
 <section class="section tight" id="example">
   <div class="wrap"><div class="prose-wide">
     <div class="section-head">
-      <h2>Worked example</h2>
-      <p>One drive, scored from start to finish. We planned for 40 volunteers working 4 hours each, with a fund of Rs. 60,000 and a target of 1,000 meals. In the end we spent Rs. 50,000, reached 800 people, had 50 volunteers who gave 150 hours in total, served 900 meals and worked with one outside partner.</p>
+      <h2>An example drive</h2>
+      <p>A food drive planned for 40 volunteers giving 4 hours each, a budget of Rs. 60,000 and a target of 1,000 meals. On the day, it spent Rs. 50,000, helped 800 people, had 50 volunteers who gave 150 hours in total, served 900 meals, and worked with one outside partner.</p>
     </div>
     <div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Variable</th><th>Calculation</th><th class="num">Result</th></tr></thead>
+      <thead><tr><th>Measure</th><th>How it was worked out</th><th class="num">Score</th></tr></thead>
       <tbody>
-        <tr><td><code>AvgHours</code></td><td>150 ÷ 50</td><td class="num">3 hours</td></tr>
-        <tr><td><code>CostPerPerson</code></td><td>50,000 ÷ 800</td><td class="num">Rs. 62.50</td></tr>
-        <tr><td><code>BudgetUsed</code></td><td>50,000 ÷ 60,000</td><td class="num">0.833</td></tr>
-        <tr><td><code>CostScore</code></td><td>62.50 is more than 53.42, so 5342 ÷ 62.50</td><td class="num">85.47</td></tr>
-        <tr><td><code>BudgetScore</code></td><td>0.833 ≤ 1.00</td><td class="num">100</td></tr>
-        <tr><td><code>TurnoutScore</code></td><td>100 × 50 ÷ 40 = 125, which is within 150</td><td class="num">125</td></tr>
-        <tr><td><code>TimeScore</code></td><td>3 ≤ 4</td><td class="num">100</td></tr>
-        <tr><td><code>MoneyScore</code></td><td>√(85.47 × 100)</td><td class="num">92.45</td></tr>
-        <tr><td><code>VolunteerScore</code></td><td>2 × 125 × 100 ÷ (125 + 100)</td><td class="num">111.11</td></tr>
-        <tr><td><code>ImpactScore</code></td><td>100 × 900 ÷ 1000</td><td class="num">90</td></tr>
-        <tr><td><code>PartnerBonus</code></td><td><code>HasPartner</code> = 1</td><td class="num">10</td></tr>
-        <tr class="total"><td><code>EDPI</code></td><td>0.25 × 92.45 + 0.25 × 111.11 + 0.50 × 90 + 10</td><td class="num">105.89</td></tr>
+        <tr><td>Cost per person helped</td><td>Rs. 50,000 ÷ 800 people = Rs. 62.50, above the usual Rs. 53.42</td><td class="num">85.47</td></tr>
+        <tr><td>Budget</td><td>Spent 83% of the budget, so no penalty</td><td class="num">100</td></tr>
+        <tr><td><b>Money</b></td><td>Cost and budget combined</td><td class="num"><b>92.45</b></td></tr>
+        <tr><td>Turnout</td><td>50 volunteers came against 40 planned (125%)</td><td class="num">125</td></tr>
+        <tr><td>Time per volunteer</td><td>3 hours each on average, within the 4 planned</td><td class="num">100</td></tr>
+        <tr><td><b>Volunteers</b></td><td>Turnout and time combined</td><td class="num"><b>111.11</b></td></tr>
+        <tr><td><b>Impact</b></td><td>900 of 1,000 meals (90% of target)</td><td class="num"><b>90</b></td></tr>
+        <tr><td><b>Partner bonus</b></td><td>Worked with an outside partner</td><td class="num"><b>+10</b></td></tr>
+        <tr class="total"><td>EDPI</td><td>25% Money + 25% Volunteers + 50% Impact + bonus</td><td class="num">105.89</td></tr>
       </tbody>
     </table></div>
-    <p class="after-table">This drive scored 105.89. More volunteers came than we planned and we had a partner, which pushed the score up. But we spent more per person than usual and reached only 90% of our impact target, so the score stayed below the maximum.</p>
+    <p class="after-table">This drive beat its plan overall. More volunteers came than expected and it had a partner. But it spent more per person than usual and reached 90% of its meal target, so those are the two things to discuss in the debrief.</p>
   </div>
 </div>
 </section>
 
 <section class="section tight tint" id="reading">
   <div class="wrap"><div class="prose">
-    <h2>Reading the score</h2>
-    <p>EDPI does not come with a fixed pass mark, and that is on purpose.</p>
+    <h2>Reading a score</h2>
     <ul>
-      <li><b>100 is the reference point.</b> Every score compares the result with the plan, so 100 means the drive did what it said it would do. A score is easier to understand when it is measured against the drive's own goals and not against a number picked at random.</li>
-      <li><b>Above 100 means the drive beat its plan.</b> This can happen through extra turnout or a partnership. Because turnout is limited and impact can't go past 100, one lucky area can't push a drive far above the rest.</li>
-      <li><b>Below 100 means something fell short, and the pillar scores say what.</b> Look at the money, volunteer and impact scores one by one. The one furthest below 100 is the area to talk about in the debrief.</li>
-      <li><b>Compare a drive with our past drives of the same type.</b> Because every score is measured against that drive's own plan, a rising score over time shows that we are planning better and delivering better.</li>
+      <li><b>100 means the drive did what it planned.</b> Every score is measured against the drive's own targets, not against an outside benchmark.</li>
+      <li><b>Above 100 means it beat its plan,</b> through extra turnout or a partnership. Limits on each part stop one lucky result from pushing a score far above the rest.</li>
+      <li><b>Below 100 means something fell short,</b> and the three part scores show what. The lowest one is the place to start in the debrief.</li>
+      <li><b>Compare like with like.</b> The most useful comparison is with our past drives of the same kind. A rising score over time means we are planning and delivering better.</li>
     </ul>
-    <p>We chose not to set labels like "good" or "poor" for ranges of scores. Any cut-off would be a guess until ElevateX has scored enough drives to know what a typical result looks like.</p>
+    <p>We have deliberately not labelled score ranges as "good" or "poor". Any cut-off would be a guess until we have scored enough drives to know what a typical result looks like.</p>
   </div>
 </div>
 </section>
 
-<section class="section tight" id="rules">
+<section class="section tight" id="methodology">
   <div class="wrap"><div class="prose-wide">
     <div class="section-head">
-      <h2>Data rules</h2>
-      <p>What happens when a number is zero or looks wrong.</p>
+      <h2>Methodology</h2>
+      <p>The full calculation, for anyone who wants to check a score by hand. It runs in four steps.</p>
     </div>
+
+    <h3 class="calc-step">1. Basic figures</h3>
+    <div class="formula">
+      <p>Average hours per volunteer = total volunteer hours ÷ volunteers who came</p>
+      <p>Cost per person helped = money spent ÷ people helped</p>
+      <p>Share of budget used = money spent ÷ budget</p>
+    </div>
+    <div class="why"><p>Ratios and averages let a small drive be compared fairly with a large one.</p></div>
+
+    <h3 class="calc-step">2. Five measures</h3>
+    <div class="formula">
+      <p><b>Cost:</b> 100 if cost per person is Rs. 53.42 or less. Otherwise 100 × 53.42 ÷ cost per person.</p>
+      <p><b>Budget:</b> 100 up to 100% of the budget. Above that, 2 points are lost for every extra 1% spent, reaching 0 at 150%.</p>
+      <p><b>Turnout:</b> 100 × volunteers who came ÷ volunteers planned, up to a maximum of 150.</p>
+      <p><b>Time:</b> 100 if average hours are at or below the plan. Otherwise 100 × planned hours ÷ average hours.</p>
+      <p><b>Impact:</b> 100 × impact achieved ÷ impact target, up to a maximum of 100.</p>
+    </div>
+    <div class="why"><p>Each measure compares the result with the plan. Spending less than usual, or finishing early, earns full marks but nothing extra, so one very good number can't hide a problem elsewhere.</p></div>
+
+    <h3 class="calc-step">3. Three parts and the bonus</h3>
+    <div class="formula">
+      <p><b>Money</b> = √(Cost × Budget)</p>
+      <p><b>Volunteers</b> = 2 × Turnout × Time ÷ (Turnout + Time)</p>
+      <p><b>Impact</b> = the impact measure from step 2</p>
+      <p><b>Partner bonus</b> = 10 if the drive had an outside partner, otherwise 0</p>
+    </div>
+    <div class="why"><p>Money and Volunteers are each combined in a way that stays close to the weaker of their two measures. A turnout of 150 with a time score of 50 gives 75, not the simple average of 100. A drive has to do well on both to score well.</p></div>
+
+    <h3 class="calc-step">4. Final score</h3>
+    <div class="formula formula-final">
+      <p>EDPI = 0.25 × Money + 0.25 × Volunteers + 0.50 × Impact + Partner bonus</p>
+    </div>
+    <div class="why"><p>A weighted total is simple to check by hand. The highest possible score is 115: Money 100, Volunteers 120 (turnout 150, time 100) and Impact 100 give 105, plus the 10-point bonus.</p></div>
+
+    <h3 class="table-title">Fixed values</h3>
     <div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Situation</th><th>Rule</th></tr></thead>
+      <thead><tr><th>Value</th><th class="num">Setting</th></tr></thead>
       <tbody>
-        <tr><td><code>PeopleHelped</code> = 0</td><td><code>CostScore</code> = 0, and the record is flagged</td></tr>
-        <tr><td><code>Spent</code> = 0 and <code>PeopleHelped</code> is more than 0</td><td><code>CostScore</code> = 100</td></tr>
-        <tr><td><code>Volunteers</code> = 0</td><td><code>TurnoutScore</code>, <code>TimeScore</code> and <code>VolunteerScore</code> are all 0</td></tr>
-        <tr><td>Number of <code>HoursEach</code> entries is not equal to <code>Volunteers</code></td><td>The submission is rejected</td></tr>
-        <tr><td>Any <code>HoursEach</code> above <code>MaxHours</code> or below <code>MinHours</code></td><td>Flagged for review</td></tr>
-        <tr><td><code>Spent</code> above 1.5 × <code>Budget</code></td><td>Flagged for review (<code>BudgetScore</code> is already 0)</td></tr>
-        <tr><td>Any planning value is 0 or less</td><td>Rejected, because the plan is not valid</td></tr>
-        <tr><td>A planning value changed after the drive started</td><td>Rejected, because planning values are locked</td></tr>
+        <tr><td>Usual cost per person helped</td><td class="num">Rs. 53.42</td></tr>
+        <tr><td>Budget penalty starts at</td><td class="num">100% of budget</td></tr>
+        <tr><td>Budget score reaches 0 at</td><td class="num">150% of budget</td></tr>
+        <tr><td>Highest turnout score</td><td class="num">150</td></tr>
+        <tr><td>Weights: Money, Volunteers, Impact</td><td class="num">25%, 25%, 50%</td></tr>
+        <tr><td>Partner bonus</td><td class="num">10 points</td></tr>
+        <tr><td>Accepted hours per volunteer</td><td class="num">0.5 to 24</td></tr>
       </tbody>
     </table></div>
-    <p class="after-table">The minimum-hours check matters. A low average raises the time score, so without it a drive could add volunteers who log almost no time and look good on both turnout and time.</p>
+
+    <h3 class="table-title">Data checks</h3>
+    <div class="table-wrap"><table class="data-table">
+      <thead><tr><th>If</th><th>Then</th></tr></thead>
+      <tbody>
+        <tr><td>No people were helped</td><td>Cost scores 0 and the drive is flagged</td></tr>
+        <tr><td>Nothing was spent but people were helped</td><td>Cost scores 100</td></tr>
+        <tr><td>No volunteers came</td><td>Turnout, Time and Volunteers all score 0</td></tr>
+        <tr><td>The hours on the sign-in sheet don't match the number of volunteers</td><td>The results are rejected</td></tr>
+        <tr><td>Any volunteer's hours are under 0.5 or over 24</td><td>Flagged for review</td></tr>
+        <tr><td>Spending is more than 1.5 times the budget</td><td>Flagged for review</td></tr>
+        <tr><td>A target is 0 or less, or was changed after the drive started</td><td>The plan is rejected</td></tr>
+      </tbody>
+    </table></div>
+    <p class="after-table">The minimum-hours check matters: without it, a drive could add volunteers who log almost no time and look better on both turnout and time.</p>
   </div>
 </div>
 </section>
@@ -396,24 +264,23 @@
 <section class="section tight tint" id="limits">
   <div class="wrap split" style="align-items:start">
     <div class="prose">
-      <h2>Why EDPI looks the way it does</h2>
+      <h2>Why it is built this way</h2>
       <ul>
-        <li><b>Everything is compared with a plan.</b> This makes drives of different sizes comparable.</li>
-        <li><b>Cost is measured per beneficiary.</b> It shows how well money turns into help.</li>
-        <li><b>Geometric mean for money, harmonic mean for volunteers.</b> Both stop a strong result in one area from hiding a weak result in another.</li>
-        <li><b>Impact gets half the weight.</b> It is the purpose of the drive.</li>
-        <li><b>Scores have limits.</b> Without limits, one extreme number could decide the whole index.</li>
-        <li><b>Partnerships are a bonus.</b> They help, but a drive doesn't need one.</li>
+        <li><b>Every drive is judged against its own plan,</b> so drives of different sizes can be compared.</li>
+        <li><b>Cost is measured per person helped,</b> because that shows how well money turns into help.</li>
+        <li><b>Paired measures are combined strictly,</b> so a strong result in one can't hide a weak result in the other.</li>
+        <li><b>Impact carries half the weight,</b> because it is the purpose of the drive.</li>
+        <li><b>Every part has a limit,</b> so no single extreme number decides the score.</li>
       </ul>
     </div>
     <div class="prose">
       <h2>Limitations</h2>
       <ul>
-        <li>The weights and limits are choices made by ElevateX. They are not the result of a statistical study, and another organisation might choose different ones.</li>
-        <li>The impact score uses one impact measure per drive. It can't capture how good the help was or how long it lasts.</li>
-        <li>Planned values are set by the organiser, so the index is only fair if targets are realistic and locked before the drive.</li>
-        <li>Volunteer hours are written down by people, so they should be checked against the sign-in sheet.</li>
-        <li>EDPI is new. We will review the settings as more drives are scored.</li>
+        <li>The weights and limits are ElevateX's own choices, not the result of a statistical study.</li>
+        <li>Impact is measured in one unit per drive. It can't capture the quality of the help or how long it lasts.</li>
+        <li>The score is only as fair as the targets. They need to be realistic and set before the drive.</li>
+        <li>Volunteer hours are recorded by people, so they are checked against the sign-in sheet.</li>
+        <li>EDPI is new, and we will review its settings as more drives are scored.</li>
       </ul>
     </div>
   </div>
@@ -421,8 +288,8 @@
 
 <section class="section tight">
   <div class="wrap"><div class="prose">
-    <h2>Credits and ownership</h2>
-    <p>The ElevateX Drive Performance Index was designed and developed in full by <a href="founder.html">Vivaan Agarwal</a> for ElevateX. This includes the idea, the mathematical framework, the scoring rules and the written explanation. EDPI is the official property of ElevateX and may not be copied or changed without permission.</p>
+    <h2>Credits</h2>
+    <p>The ElevateX Drive Performance Index was designed and developed by <a href="founder.html">Vivaan Agarwal</a> for ElevateX, including the idea, the scoring framework and this explanation. EDPI is the property of ElevateX and may not be copied or changed without permission.</p>
     <p><a href="welfare.html" class="arrow-link">See how our drives work</a></p>
   </div>
 </div>
