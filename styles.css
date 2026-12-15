@@ -267,8 +267,7 @@ a.card:hover .media img { transform: scale(1.03); }
 .person details[open] summary::after { content: '−'; }
 .person details p { font-size: 15px; color: var(--ink-2); margin: 10px 0 0; }
 .person .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 14px; }
-.person .links a { font-size: 13px; font-weight: 600; text-decoration: none; padding: 6px 11px; border-radius: 999px; background: var(--bg-2); color: var(--ink-2); }
-.person .links a:hover { background: var(--green-soft); color: var(--green); }
+.person .links .btn { padding: 9px 16px; font-size: 14px; }
 .team-grid.founders .person .photo { aspect-ratio: 4 / 4.4; }
 
 /* ---------------------------------------------------------------- articles / blog */
