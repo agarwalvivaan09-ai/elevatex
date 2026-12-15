@@ -198,7 +198,7 @@ LEADERSHIP = [
     ('shreya', 'Shreya Parekh', 'Chief Financial Officer', 'images/team/elevatex-shreya-parekh.jpg', ['https://www.instagram.com/shreya__parekh']),
     ('akshat', 'Akshat Pansari', 'Chief Operating Officer', 'images/team/elevatex-akshat-pansari.jpg', ['https://www.instagram.com/pansariakshat']),
     ('aryamn', 'Aryamn Bagaria', 'Chief Human Resources Officer', 'images/team/elevatex-aryamn-bagaria.jpg', ['https://www.instagram.com/aryamnbagaria']),
-    ('leora', 'Leora Tapadia', 'Chief Marketing Officer', 'images/team/elevatex-leora-tapadia.jpg', []),
+    ('leora', 'Leora Taparia', 'Chief Marketing Officer', 'images/team/elevatex-leora-taparia.jpg', []),
     ('samarth', 'Samarth Agarwal', 'Director of Drives', 'images/team/elevatex-samarth-agarwal.jpg', ['https://www.instagram.com/samarth_agxrwal']),
     ('farishta', 'Farishta Halim', 'Director of Events', 'images/team/elevatex-farishta-halim.jpg', ['https://www.instagram.com/farishtahalim']),
 ]
