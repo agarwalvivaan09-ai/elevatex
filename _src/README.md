@@ -28,6 +28,10 @@ All images live in `images/`:
 
 Image sizes and previews need Pillow (`pip install pillow`). Keep photos under about 1600 px on the long side so pages stay fast on phones.
 
+## Documents
+
+PDFs linked from the site live in `documents/` (for now, the EDPI framework and volunteer guide). Replace a file under the same name to update it everywhere.
+
 ## Look and feel
 
 ElevateX's own colours (cream, forest green, brown, and the coral, amber, sky, plum and leaf of the logo's hands), Fraunces for headings and Inter for text. Glass (frosted, see-through panels) is used in a few places only: the header, the phone menu, the photo labels, the numbers on the homepage and the photo viewer. Each glass surface has a solid fallback and turns solid for visitors who turn transparency off in their device settings.
