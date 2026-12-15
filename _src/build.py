@@ -190,11 +190,11 @@ ADVISORS = [
     ('abhaay', 'Abhaay Jhawar', 'Former CMO & Head of Operations', 'images/team/elevatex-abhaay-jhawar.jpeg',
      ['https://www.instagram.com/abhaay09', 'https://www.linkedin.com/in/abhaay-jhawar-054734370']),
     ('pragya', 'Pragya Chharia', 'Former CMO', 'images/team/elevatex-pragya-chharia.jpg', ['https://www.instagram.com/pragyachharia._']),
-    ('nityam', 'Nityam Chaurasia', 'Former Head of Events', None, []),
+    ('nityam', 'Nityam Chaurasia', 'Former Head of Events', 'images/team/elevatex-nityam-chaurasia.jpg', []),
     ('yaahvi', 'Yaahvi Kamalia', 'Former Head of Events', 'images/team/elevatex-yaahvi-kamalia.jpg', ['https://www.instagram.com/yaahvikamalia']),
 ]
 LEADERSHIP = [
-    ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', None, []),
+    ('kashvi', 'Kashvi Saraogi', 'Chief Executive Officer', 'images/team/elevatex-kashvi-saraogi.jpg', []),
     ('shreya', 'Shreya Parekh', 'Chief Financial Officer', 'images/team/elevatex-shreya-parekh.jpg', ['https://www.instagram.com/shreya__parekh']),
     ('akshat', 'Akshat Pansari', 'Chief Operating Officer', None, []),
     ('aryaman', 'Aryaman Bagaria', 'Chief Human Resources Officer', None, []),
