@@ -225,11 +225,11 @@ def ld(data):
 
 
 def people_schema(name):
-    """Founders, leadership and advisors on the Team page; the founder on each founder's note."""
+    """Founders, advisors and leadership on the Team page; the founder on each founder's note."""
     if name == 'team.html':
         return ld({'@context': 'https://schema.org', '@type': 'NGO', '@id': ORG['@id'], 'name': 'ElevateX',
                    'founder': [{'@id': p['@id']} for p in FOUNDER_NODES.values()],
-                   'member': list(FOUNDER_NODES.values()) + LEADERSHIP_NODES + ADVISOR_NODES})
+                   'member': list(FOUNDER_NODES.values()) + ADVISOR_NODES + LEADERSHIP_NODES})
     if name in FOUNDER_NODES:
         return ld({'@context': 'https://schema.org', '@type': 'ProfilePage', 'mainEntity': FOUNDER_NODES[name]})
     return ''
